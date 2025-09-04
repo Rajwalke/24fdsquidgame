@@ -11,6 +11,10 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+    background-image: url('./bg.png');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
   min-height: 100vh;
   overflow-x: hidden;
   overflow-y: auto;
@@ -28,7 +32,6 @@ body {
   position: relative;
   width: 100%;
   aspect-ratio: 16/9;
-  background-image: url('assets/bg.jpg');
   background-size: cover;
   background-position: center;
   overflow: hidden;
@@ -46,6 +49,7 @@ body {
   border: 3px solid white;
   z-index: 10;
   border-radius: 8px;
+  transform: scaleX(-1);
 }
 
 #doll {

@@ -3,16 +3,13 @@ let doll = document.getElementById("doll");
 let webcam = document.getElementById("webcam");
 let result = document.getElementById("result");
 let lightIndicator = document.getElementById("light-indicator");
-
 let startBtn = document.getElementById("startBtn");
 let restartBtn = document.getElementById("restartBtn");
-
 let bgMusic = document.getElementById("bgMusic");
 let winSound = document.getElementById("winSound");
 let eliminatedSound = document.getElementById("eliminatedSound");
 let greenSound = document.getElementById("greenSound");
 let redSound = document.getElementById("redSound");
-
 let currentLeft = 20;
 let isGreenLight = true;
 let playing = false;
